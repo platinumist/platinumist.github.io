@@ -239,63 +239,49 @@ body {
   background: #fff;
 }
 
-/* 首页索引 */
+/* 主页与课程索引 */
 .archive-intro {
   margin-bottom: 1.8rem;
   padding: 1.05rem 0 1.35rem;
   border-top: 3px solid var(--archive-blue);
   border-bottom: 1px solid var(--archive-line);
 }
-.md-typeset .archive-kicker {
-  margin: 0 0 .65rem;
-  color: var(--archive-blue);
-  font-size: .65rem;
-  font-weight: 600;
-  letter-spacing: .14em;
-}
 .archive-intro h1 {
   margin-bottom: .8rem;
   font-size: 2rem;
 }
-.md-typeset .archive-description {
-  max-width: 34rem;
-  margin: 0;
-  line-height: 1.9;
+.md-typeset .archive-intro p:last-child {
+  margin-bottom: 0;
 }
-.md-typeset .archive-status {
-  margin: .9rem 0 0;
-  color: var(--archive-muted);
-  font-size: .66rem;
-}
-.md-content:has(.archive-intro) table:not([class]) {
+.archive-course-index table:not([class]) {
   border: 0;
   background: transparent;
   table-layout: fixed;
 }
-.md-content:has(.archive-intro) table:not([class]) :is(th, td) {
+.archive-course-index table:not([class]) :is(th, td) {
   padding: .65rem .15rem;
 }
-.md-content:has(.archive-intro) table:not([class]) th {
+.archive-course-index table:not([class]) th {
   background: transparent;
   color: var(--archive-muted);
   font-size: .6rem;
   font-weight: 400;
   letter-spacing: .06em;
 }
-.md-content:has(.archive-intro) table:not([class]) :is(th, td):first-child {
+.archive-course-index table:not([class]) :is(th, td):first-child {
   width: 3.7rem;
   color: var(--archive-muted);
   font-family: var(--md-code-font);
   font-size: .63rem;
 }
-.md-content:has(.archive-intro) table:not([class]) :is(th, td):nth-child(2) {
+.archive-course-index table:not([class]) :is(th, td):nth-child(2) {
   width: 45%;
 }
-.md-content:has(.archive-intro) table:not([class]) td:last-child {
+.archive-course-index table:not([class]) td:last-child {
   color: var(--archive-muted);
   font-size: .68rem;
 }
-.md-content:has(.archive-intro) table:not([class]) tbody tr:last-child td {
+.archive-course-index table:not([class]) tbody tr:last-child td {
   border-bottom: 1px solid var(--archive-line);
 }
 
@@ -342,14 +328,14 @@ body {
   .md-typeset h2 {
     font-size: 1.1rem;
   }
-  .md-content:has(.archive-intro) table:not([class]) :is(th, td):first-child {
+  .archive-course-index table:not([class]) :is(th, td):first-child {
     width: 2.8rem;
     font-size: .56rem;
   }
-  .md-content:has(.archive-intro) table:not([class]) :is(th, td):nth-child(2) {
+  .archive-course-index table:not([class]) :is(th, td):nth-child(2) {
     width: 43%;
   }
-  .md-content:has(.archive-intro) table:not([class]) td:last-child {
+  .archive-course-index table:not([class]) td:last-child {
     font-size: .62rem;
   }
 }
