@@ -1,6 +1,6 @@
 # studyinpolymer
 
-个人学习资料库：<https://platinumist.github.io/studyinpolymer/>。
+学习资料库：<https://platinumist.github.io/studyinpolymer/>。
 
 ## 修改位置说明
 

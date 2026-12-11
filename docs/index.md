@@ -5,7 +5,7 @@ hide:
 
 <div class="archive-intro" markdown="1">
 
-# studyinpolymer
+# 聚学链
 
 高分子系相关课程的笔记、复习资料和历年试题（正在建设中...）。
 
