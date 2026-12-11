@@ -223,6 +223,16 @@ body {
   display: block;
 }
 
+.curriculum-plan table:not([class]) th {
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 44.984375em) {
+  .curriculum-plan table:not([class]) :is(th, td) {
+    padding-inline: .42rem;
+  }
+}
+
 /* 公式与 PDF */
 .md-typeset :is(.arithmatex, .MathJax_Display) {
   max-width: 100%;
