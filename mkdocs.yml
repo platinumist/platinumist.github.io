@@ -33,7 +33,12 @@ not_in_nav: |
 
 nav:
   - 主页: index.md
-  - 培养方案: curriculum.md
+  - 培养方案:
+      - 方案总览: curriculum.md
+      - 2024级高分子材料与工程: curriculum/polymer-2024.md
+      - 2025级高分子材料与工程: curriculum/polymer-2025.md
+      - 2025级智慧高分子卓越培养项目: curriculum/smart-polymer-2025.md
+      - 2026级高分子材料与工程: curriculum/polymer-2026.md
   - 课程资料:
       - 课程总览: courses/index.md
       - 数理基础课:

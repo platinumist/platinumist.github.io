@@ -8,7 +8,7 @@
 | --- | --- |
 | 站名、主页介绍 | `mkdocs.yml`、`docs/index.md` |
 | 课程总览 | `docs/courses/index.md` |
-| 培养方案、友情链接 | `docs/curriculum.md`、`docs/links.md` |
+| 培养方案、友情链接 | `docs/curriculum.md`、`docs/curriculum/`、`docs/links.md` |
 | 配色、字体、排版 | `docs/assets/stylesheets/archive.css` |
 | 导航、主题配置 | `mkdocs.yml` |
 | 课程说明、章节页面 | `docs/` 下的 Markdown 文件 |
