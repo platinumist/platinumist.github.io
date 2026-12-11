@@ -1,0 +1,21 @@
+name: 反馈勘误
+description: 报告课程内容错误、失效链接或预览问题
+title: "[勘误] "
+body:
+  - type: input
+    id: location
+    attributes:
+      label: 课程和位置
+      description: 填写课程、页面网址或章节；PDF 请附页码。
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: 问题和修改建议
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: 希望公开的署名

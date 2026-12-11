@@ -1,0 +1,22 @@
+name: 投稿课程资料
+description: 提供笔记、试题、参考书目或学习经验
+title: "[投稿] "
+body:
+  - type: input
+    id: course
+    attributes:
+      label: 课程及适用学期
+      description: 请写课程全名和版本，例如大学物理（甲）Ⅱ。
+    validations:
+      required: true
+  - type: textarea
+    id: material
+    attributes:
+      label: 资料内容和来源
+      description: 填写资料类型，附上原始链接或可公开的文件。
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: 希望公开的署名

@@ -1,4 +1,4 @@
-# platinumist.github.io
+# 聚学链
 
 个人学习资料库：<https://platinumist.github.io/>。
 
@@ -6,7 +6,9 @@
 
 | 内容 | 文件 |
 | --- | --- |
-| 首页介绍、课程索引 | `docs/index.md` |
+| 站名、主页介绍 | `mkdocs.yml`、`docs/index.md` |
+| 课程总览 | `docs/courses/index.md` |
+| 培养方案、友情链接 | `docs/curriculum.md`、`docs/links.md` |
 | 配色、字体、排版 | `docs/assets/stylesheets/archive.css` |
 | 导航、主题配置 | `mkdocs.yml` |
 | 课程说明、章节页面 | `docs/` 下的 Markdown 文件 |
@@ -32,11 +34,12 @@ python -m venv .venv
 
 ```powershell
 .\.venv\Scripts\python.exe -m mkdocs build --strict
+.\.venv\Scripts\python.exe tools/check_pdf_embeds.py site
 git status --short
 git diff
 ```
 
-构建通过后，提交需要发布的源文件并推送到 `main`。GitHub Actions 自动发布到 GitHub Pages。
+投稿和勘误方式见[参与贡献](docs/contributing.md)。新增章节时一起更新对应课程页和 `mkdocs.yml`。PR 会运行严格构建和 PDF 引用检查，合入 `main` 后由 GitHub Actions 发布到 GitHub Pages。
 
 本地和 CI 使用 `requirements.txt` 中的同一组版本。`.venv/` 和 `site/` 由 Git 忽略。
 
