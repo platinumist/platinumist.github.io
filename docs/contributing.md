@@ -1,7 +1,7 @@
 # 参与贡献
 
 - [反馈勘误](https://github.com/platinumist/platinumist.github.io/issues/new?template=correction.yml)时，请注明课程、页面或 PDF 页码，说明建议如何修改。
-- [投稿课程资料](https://github.com/platinumist/platinumist.github.io/issues/new?template=resource.yml)时，请注明课程、适用学期、资料链接、出处和希望公开的署名。第三方资料优先链接原出处。
+- [投稿课程资料](https://github.com/platinumist/platinumist.github.io/issues/new?template=resource.yml)时，请注明课程、适用学期、资料链接、出处和希望公开的署名。第三方资料需优先链接原出处。
 
 ## 提交修改
 
