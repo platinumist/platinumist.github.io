@@ -1,4 +1,5 @@
-site_name: 聚学链
+site_name: studyinpolymer
+site_url: https://platinumist.github.io/studyinpolymer/
 theme:
   name: material
   language: zh  # 设置为中文

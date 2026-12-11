@@ -1,6 +1,6 @@
-# 聚学链
+# studyinpolymer
 
-个人学习资料库：<https://platinumist.github.io/>。
+个人学习资料库：<https://platinumist.github.io/studyinpolymer/>。
 
 ## 修改位置说明
 
@@ -26,7 +26,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m mkdocs serve --dev-addr 127.0.0.1:8000
 ```
 
-打开 <http://127.0.0.1:8000/>。保存文件后页面自动刷新，按 `Ctrl+C` 停止预览。
+打开 <http://127.0.0.1:8000/studyinpolymer/>。保存文件后页面自动刷新，按 `Ctrl+C` 停止预览。
 
 以后预览只需执行最后一条命令。
 
