@@ -12,5 +12,3 @@ hide:
 [浏览课程资料](courses/index.md) · [参与贡献](contributing.md)
 
 </div>
-
-[其他资源](rubbish.md)
